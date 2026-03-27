@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@keyframes scroll {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.animate-scroll {
+  animation: scroll 25s steps(7) infinite;
+}
+
+/* * {
+  border: 2px solid red;
+} */
